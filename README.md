@@ -141,7 +141,7 @@ Open the application:
 * **Swagger UI:** http://127.0.0.1:8000/docs
 * **ReDoc:** http://127.0.0.1:8000/redoc
 
-## Learning Goal
+## Learning Goals of this repository
 
 The objective of this repository is to build a strong foundation in FastAPI and gradually develop production-ready backend applications using modern Python development practices.
 
